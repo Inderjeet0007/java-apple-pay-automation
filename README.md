@@ -72,8 +72,8 @@ If these are not installed, please do get Java and Maven installed.
 
 - Clone the Repository: First, clone the repository containing the code.
 ```java
-git clone <repository-url>
-cd <repository-folder> 
+git clone https://github.com/Inderjeet0007/java-apple-pay-automation.git
+cd java-apple-pay-automation 
 ```
 - Add Dependencies: The `pom.xml` file already includes the necessary dependencies for Appium, Selenium, TestNG, and other required libraries.
 - Install Dependencies: Run the following Maven command to install the necessary dependencies:
